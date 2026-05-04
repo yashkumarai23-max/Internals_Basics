@@ -1,0 +1,22 @@
+{
+  "experiment_name": "coinpulse-gas-fee-gwei",
+  "models": [
+    {
+      "name": "Ridge",
+      "mae": 11.574,
+      "rmse": 17.3901,
+      "r2": 0.8686,
+      "mape": 91.2333
+    },
+    {
+      "name": "RandomForest",
+      "mae": 16.6003,
+      "rmse": 19.2121,
+      "r2": 0.8397,
+      "mape": 84.64
+    }
+  ],
+  "best_model": "Ridge",
+  "best_metric_name": "mae",
+  "best_metric_value": 11.574
+}

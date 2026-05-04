@@ -1,0 +1,12 @@
+{
+  "image_name": "coinpulse-predictor",
+  "image_tag": "v1",
+  "base_image": "python:3.12-slim",
+  "test_input": {
+    "network_congestion": 0.7,
+    "txn_size_bytes": 1310,
+    "is_priority": 0,
+    "block_fullness_pct": 68.1
+  },
+  "prediction": 45.3145
+}

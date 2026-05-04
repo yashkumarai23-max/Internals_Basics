@@ -1,0 +1,7 @@
+{
+  "registered_model_name": "coinpulse-gas-fee-gwei-predictor",
+  "version": 1,
+  "run_id": "PLACEHOLDER_RUN_ID",
+  "source_metric": "mae",
+  "source_metric_value": 11.574
+}

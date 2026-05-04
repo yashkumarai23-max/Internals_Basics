@@ -1,0 +1,7 @@
+{
+  "best_model_name": "Ridge",
+  "best_mae": 11.574,
+  "best_run_id": "PLACEHOLDER_RUN_ID",
+  "ridge_run_id": "PLACEHOLDER_RIDGE_RUN_ID",
+  "rf_run_id": "PLACEHOLDER_RF_RUN_ID"
+}
